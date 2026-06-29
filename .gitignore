@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+.multiagentEvaluator1/
+multiagentEvaluator1/
